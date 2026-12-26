@@ -130,7 +130,7 @@ export const aboutData: About = {
     { label: 'Nationality', text: 'USA', Icon: FlagIcon },
     { label: 'Interests', text: 'Writing, Music, Social Sciences', Icon: SparklesIcon },
     { label: 'Study', text: 'Northwestern University', Icon: AcademicCapIcon },
-    { label: 'Employment', text: 'Entrepreneur', Icon: BuildingOffice2Icon },
+    { label: 'Employment', text: 'Digital Bazaar', Icon: BuildingOffice2Icon },
   ],
 };
 
@@ -303,6 +303,26 @@ export const education: TimelineItem[] = [
 
 export const experience: TimelineItem[] = [
   {
+    date: 'May 2026 - present',
+    location: 'Digital Bazaar',
+    title: 'Software Engineer',
+    content: (
+      <p>
+        Build and deploy verifiable credential systems based on W3C standards at{' '}
+        <a className="underline" href="https://digitalbazaar.com/" target="_blank">
+          Digital Bazaar
+        </a>
+        . Work spans backend development in Node.js, Terraform infrastructure, and production releases of{' '}
+        <a className="underline" href="https://github.com/stateofca/opencred" target="_blank">
+          OpenCred
+        </a>
+        , an open source platform for verifying digital credentials. Created the company's shared AI harness, which
+        gives engineers a common set of security rules, automated guardrails, and reusable skills for AI-assisted
+        development.
+      </p>
+    ),
+  },
+  {
     date: 'December 2025 - present',
     location: 'Attorney Generals Alliance',
     title: 'Technical Advisor, Partnership for Youth Online Safety',
@@ -314,7 +334,7 @@ export const experience: TimelineItem[] = [
     ),
   },
   {
-    date: 'October 2023 - present',
+    date: 'October 2023 - May 2026',
     title: 'Freelance Senior Software Engineer (Product)',
     content: (
       <div>
@@ -323,39 +343,42 @@ export const experience: TimelineItem[] = [
             <a className="underline" href="https://cardlessid.org/" target="_blank">
               Cardless ID
             </a>{' '}
-            — A nonprofit age verification platform to age-gate websites in compliance with local laws. The website uses
-            React Router V7 and Firebase, while the backend leverages the Algorand blockchain for decentralized
-            identity. The mobile app in development is built on Expo with a custom Algorand wallet providing verifiable
-            credentials without centralized identity storage.
+            — Built a nonprofit age verification platform to age-gate websites in compliance with local laws. The
+            website used React Router V7 and Firebase, while the backend used the Algorand blockchain for decentralized
+            identity. The mobile app was built on Expo with a custom Algorand wallet providing verifiable credentials
+            without centralized identity storage.
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
             <a className="underline" href="https://github.com/djscruggs/claude-architect-course" target="_blank">
               Claude Architect Course
             </a>{' '}
-            — A hands-on course teaching developers how to build production-grade applications with Claude AI, covering
-            prompt engineering, tool use, and agentic workflows.
+            — Created a hands-on course that taught developers how to build production-grade applications with Claude
+            AI, covering prompt engineering, tool use, and agentic workflows.
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
-            <a className="underline" href="https://interintellect.com/salons/claude-code-for-the-humanities" target="_blank">
+            <a
+              className="underline"
+              href="https://interintellect.com/salons/claude-code-for-the-humanities"
+              target="_blank">
               Claude Code for the Humanities
             </a>{' '}
-            — Monthly course on making AI tools accessible to non-engineers.
+            — Taught a monthly course on making AI tools accessible to non-engineers.
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
             <a className="underline" href="https://github.com/djscruggs/did-resolver-agent" target="_blank">
               did-resolver-agent
             </a>{' '}
-            — A chain-agnostic MCP server that lets humans issue cryptographically signed Verifiable Credentials to AI
-            agents, scoping their permissions without relying on a central authority.
+            — Built a chain-agnostic MCP server that let humans issue cryptographically signed Verifiable Credentials to
+            AI agents, scoping their permissions without relying on a central authority.
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
             <a className="underline" href="https://blockchainrangers.com/">
               Blockchain Rangers
             </a>{' '}
-            — A full-stack blockchain scam detection system with multi-factor risk scoring and real-time smart contract
-            analysis across EtherScan, SolScan, Helius, and TON Center APIs. Vanilla JavaScript front end with Flask
-            backend. Uses DeepSeek LLM to analyze scraped token/project data and generate structured risk assessments.
-            Also features a comprehensive{' '}
+            — Built a full-stack blockchain scam detection system with multi-factor risk scoring and real-time smart
+            contract analysis across EtherScan, SolScan, Helius, and TON Center APIs. Vanilla JavaScript front end with
+            Flask backend. Used DeepSeek LLM to analyze scraped token/project data and generate structured risk
+            assessments. Also featured a comprehensive{' '}
             <a className="underline" href="https://csds.blockchainrangers.com/llms.txt">
               llms.txt
             </a>{' '}
@@ -365,8 +388,8 @@ export const experience: TimelineItem[] = [
             <a className="underline" href="https://github.com/djscruggs/trybe">
               TRYBE
             </a>{' '}
-            — A full-stack PWA in React/Remix with Prisma/Supabase as the backend and Fly.io for deployment. Currently
-            in alpha testing, serving more than a thousand paying customers and tens of thousands free users.
+            — Built a full-stack PWA in React/Remix with Prisma/Supabase as the backend and Fly.io for deployment.
+            Launched in alpha testing, serving more than a thousand paying customers and tens of thousands free users.
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
             <a className="underline" href="https://penelopetrunk.com/" target="_blank">
@@ -384,15 +407,15 @@ export const experience: TimelineItem[] = [
             <a className="underline" href="https://github.com/djscruggs/aptrs-react">
               Automated Penetration Testing Reporting System
             </a>{' '}
-            — Built an entirely new React/Vite/Tailwind front end for an outdated Python app, now serving more than
-            2,000 security professionals.
+            — Built an entirely new React/Vite/Tailwind front end for an outdated Python app, serving more than 2,000
+            security professionals.
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
             Nikozi Music (
             <a className="underline" href="https://worldbuild.fwb.help/">
               FWB/Worldcoin hackathon
             </a>
-            ) — A Worldcoin mini-app providing Spotify-style music functions integrated with the Worldcoin
+            ) — Built a Worldcoin mini-app that provided Spotify-style music functions integrated with the Worldcoin
             proof-of-humanity Mini App ecosystem.
           </li>
         </ul>
