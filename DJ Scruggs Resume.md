@@ -14,6 +14,14 @@ Entrepreneurial full-stack generalist with robust technical expertise and deep e
 
 ## **WORK HISTORY**
 
+### **Software Engineer**
+
+#### Digital Bazaar — May 2026 \- present
+
+* Build and deploy verifiable credential systems based on W3C standards, spanning Node.js backend development and Terraform infrastructure  
+* Manage production releases of [OpenCred](https://github.com/stateofca/opencred), an open source platform for verifying digital credentials  
+* Created the company's shared AI harness, giving engineers a common set of security rules, automated guardrails, and reusable skills for AI-assisted development
+
 ### **Technical Advisor, Partnership for Youth Online Safety**
 
 #### Attorney Generals Alliance — December 2025 \- present
@@ -23,14 +31,14 @@ Entrepreneurial full-stack generalist with robust technical expertise and deep e
 
 ### **Senior Software Engineer (Product)**
 
-#### Freelance — October 2023 \- present
+#### Freelance — October 2023 \- May 2026
 
-* Built [Cardless ID](https://cardlessid.org/) — nonprofit age verification platform using React Router V7, Firebase, and the Algorand blockchain for decentralized identity; mobile app in development on Expo  
+* Built [Cardless ID](https://cardlessid.org/) — nonprofit age verification platform using React Router V7, Firebase, and the Algorand blockchain for decentralized identity; mobile app built on Expo  
 * Created [did-resolver-agent](https://github.com/djscruggs/did-resolver-agent) — chain-agnostic MCP server enabling humans to issue cryptographically signed Verifiable Credentials to AI agents, scoping permissions without a central authority  
 * Developed [Blockchain Rangers](https://blockchainrangers.com/) — full-stack blockchain scam detection with multi-factor risk scoring, real-time smart contract analysis, and DeepSeek LLM-generated risk assessments  
 * Launched [TRYBE](https://github.com/djscruggs/trybe) — Full-stack PWA in React/Remix with Prisma/Supabase and Fly.io deployment, built from Figma wireframes  
 * Migrated [Penelope Trunk](https://penelopetrunk.com/) from WP Engine to DigitalOcean VPS; replaced $25,000/yr Hubspot with custom Mailster setup at under $1,500/yr; scaled email delivery to 200,000 messages/day via Amazon SES  
-* Rebuilt [Automated Penetration Testing Reporting System](https://github.com/djscruggs/aptrs-react) with a React/Vite/Tailwind; now serves 2,000+ security professionals
+* Rebuilt [Automated Penetration Testing Reporting System](https://github.com/djscruggs/aptrs-react) with a React/Vite/Tailwind, serving 2,000+ security professionals
 
 ### **Managing Partner & Technology Lead**
 
