@@ -69,18 +69,9 @@ export const heroData: Hero = {
   name: `Hi, I'm DJ!`,
   description: (
     <>
-      <div className="prose-sm text-stone-200 sm:prose-base lg:prose-lg w-2/3">
+      <div className="prose-sm text-stone-200 sm:prose-base lg:prose-lg w-full sm:w-2/3">
         <p>
-          I've spent 30 years building software, usally at the earliest stage, before there's a roadmap or a playbook.
-          These days I'm focused on a problem that matters: how do you verify age online without creating a surveillance
-          system? I founded{' '}
-          <strong className="text-stone-100 underline">
-            <a href="https://cardlessid.org/" target="_blank">
-              Cardless ID
-            </a>
-          </strong>{' '}
-          to answer that question, and I serve as Technical Advisor to a bipartisan coalition of state Attorneys General
-          on child online safety.
+          I've spent 30 years building software, usually at the earliest stage, before there's a roadmap or a playbook.
         </p>
       </div>
     </>
